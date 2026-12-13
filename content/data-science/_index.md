@@ -92,4 +92,15 @@ A reinforcement-learning project using pixel observations from Gymnasium's `CarR
 
 ![PPO policy driving in Gymnasium CarRacing](/images/ppo-stabilized-demo.gif)
 
+
+## [Vehicle Image Classification](https://huggingface.co/santimda/vehicle-image-classifier)
+
+A computer-vision project using transfer learning to classify vehicle images into three categories: bicycles, motorcycles, and cars. I collected and curated a dataset of 600 images using DuckDuckGo Image Search (DDGS), then fine-tuned a ResNet18 model using fastai and PyTorch.
+
+The model achieved 96% accuracy on the test set and was deployed as an interactive application using Gradio and Hugging Face Spaces.
+
+**Tools:** Python, PyTorch, fastai, ResNet18, transfer learning, DDGS, Gradio, Hugging Face.
+
+![Vehicle image classification application deployed on Hugging Face Spaces](/images/image-classifier.png)
+
 </div>
