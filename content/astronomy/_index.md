@@ -7,7 +7,7 @@ description: 'Research in high-energy and non-thermal astrophysics through theor
 <section class="astronomy-hero">
 <p class="astronomy-eyebrow">Research portfolio</p><h1>Research Summary</h1>
 <p class="astronomy-lead">I study high-energy and non-thermal astrophysical phenomena through theoretical modelling, numerical simulations, and multi-wavelength observations.</p>
-<p>My work asks how energetic particles are accelerated and how their radiation reveals magnetic fields, particle populations, and the physical conditions of extreme environments. My full <a href="https://ui.adsabs.harvard.edu/public-libraries/8vGw9SXzT7u1T1IWo1Ew6A">publication list on ADS</a> can be accessed here.</p>
+<p>My work asks how energetic particles are accelerated and how their radiation reveals magnetic fields, particle populations, and the physical conditions of extreme environments. My full <a href="https://scixplorer.org/public-libraries/8vGw9SXzT7u1T1IWo1Ew6A">publication list </a> can be accessed here.</p>
 </section>
 
 <section class="astronomy-metrics" aria-label="Research metrics"><div><strong>60+</strong><span>peer-reviewed publications</span></div><div><strong>8</strong><span>first-author papers</span></div><div><strong>17</strong><span>proposals as Principal Investigator</span></div><div><strong>40+</strong><span>successful observing proposals</span></div></section>
